@@ -47,6 +47,19 @@
 
 # Venues
 
+| Column Name | Datatype    | Constraints      |
+|-------------|-------------|------------------|
+| id          | INTEGER     | PK, NOT NULL     |
+| name        | STRING(100) | NOT NULL         |
+| address     | STRING(255) | NOT NULL, UNIQUE |
+| city        | STRING(100) | NOT NULL         |
+| state       | STRING(50)  | NOT NULL         |
+| zipCode     | STRING(25)  | NOT NULL         |
+| lat         | DECIMAL     | NOT NULL         |
+| lng         | DECIMAL     | NOT NULL         |
+| createdAt   | TIMESTAMP   | NOT NULL         |
+| updatedAt   | TIMESTAMP   | NOT NULL         |
+
 # Members
 
 # RSVPs
