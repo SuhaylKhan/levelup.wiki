@@ -1,0 +1,1 @@
+Levelup is an application for users to join groups and connect with other gamers.
