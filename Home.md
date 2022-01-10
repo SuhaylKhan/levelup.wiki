@@ -6,6 +6,6 @@
 
 List of features for users of [Levelup](https://lvl-up-app.herokuapp.com/).
 
-## Database Schema
+## [Database Schema](https://github.com/SuhaylKhan/levelup/wiki/Database-Schema)
 
 Schema used for the [Levelup](https://lvl-up-app.herokuapp.com/) database.
