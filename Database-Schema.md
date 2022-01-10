@@ -51,7 +51,7 @@
 |-------------|-------------|------------------|
 | id          | INTEGER     | PK, NOT NULL     |
 | name        | STRING(100) | NOT NULL         |
-| address     | STRING(256) | NOT NULL, UNIQUE |
+| address     | STRING(256) | NOT NULL         |
 | city        | STRING(100) | NOT NULL         |
 | state       | STRING(50)  | NOT NULL         |
 | zipCode     | STRING(25)  | NOT NULL         |
