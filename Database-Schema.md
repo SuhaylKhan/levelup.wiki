@@ -27,6 +27,24 @@
 
 # Events
 
+| Column Name | Datatype    | Constraints  |
+|-------------|-------------|--------------|
+| id          | INTEGER     | PK, NOT NULL |
+| hostId      | INTEGER     | NOT NULL, FK |
+| groupId     | INTEGER     | NOT NULL, FK |
+| venueId     | INTEGER     | FK           |
+| name        | STRING(100) | NOT NULL     |
+| description | TEXT        | NOT NULL     |
+| date        | DATE        | NOT NULL     |
+| capacity    | INTEGER     | NOT NULL     |
+| inPerson    | BOOLEAN     | NOT NULL     |
+| createdAt   | TIMESTAMP   | NOT NULL     |
+| updatedAt   | TIMESTAMP   | NOT NULL     |
+
+- `hostId` references `Users` table
+- `groupId` references `Groups` table
+- `venueId` references `Venues` table
+
 # Venues
 
 # Members
