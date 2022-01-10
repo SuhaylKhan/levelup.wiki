@@ -6,7 +6,7 @@
 |----------------|---------------|------------------|
 | id             | INTEGER       | PK, NOT NULL     |
 | fullName       | STRING(100)   | NOT NULL         |
-| username       | STRING(50)    | NOT NULL, UNIQUE |
+| username       | STRING(30)    | NOT NULL, UNIQUE |
 | email          | STRING(255)   | NOT NULL, UNIQUE |
 | hashedPassword | STRING.BINARY | NOT NULL         |
 | createdAt      | TIMESTAMP     | NOT NULL         |
