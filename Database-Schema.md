@@ -14,6 +14,17 @@
 
 # Groups
 
+| Column Name | Datatype    | Constraints      |
+|-------------|-------------|------------------|
+| id          | INTEGER     | PK, NOT NULL     |
+| adminId     | INTEGER     | NOT NULL, FK     |
+| name        | STRING(100) | NOT NULL, UNIQUE |
+| description | TEXT        | NOT NULL         |
+| createdAt   | TIMESTAMP   | NOT NULL         |
+| updatedAt   | TIMESTAMP   | NOT NULL         |
+
+- `adminId` references `Users` table
+
 # Events
 
 # Venues
